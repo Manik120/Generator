@@ -1,4 +1,4 @@
-# Mahavira Offer Letter Generator
+# Offer Letter Generator
 
 A Streamlit application that generates appointment letters in bulk from an Excel candidate list and a Word (.docx) template.
 
